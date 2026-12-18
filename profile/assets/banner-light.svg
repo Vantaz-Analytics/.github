@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 280" width="1200" height="280" role="img" aria-labelledby="title desc">
+  <title id="title">Vantaz Analytics</title>
+  <desc id="desc">Data, machine learning and AI for mining. A metro-style map carries data from sensors, telemetry and ERP through a data platform and ML models to alerts, reports and decisions.</desc>
+  <style>
+    .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+    .static { display: none; }
+    @media (prefers-reduced-motion: reduce) { .trains, .rotator { display: none; } .static { display: inline; } }
+  </style>
+  <rect x="1" y="1" width="1198" height="278" rx="16" fill="#fffaf6" stroke="#e6ded8" stroke-width="2"/>
+  <g transform="translate(64 64) scale(0.74)">
+    <path d="M5.82 30.35L26.07 65.15L55.65 0L30.74 7.2L5.82 30.35Z" fill="#ff7942"/>
+    <path d="M67.79 50.82L50.55 73.93L26.07 82.51V65.15L42.34 30.35L67.79 50.82Z" fill="#e23b3b"/>
+    <path d="M55.65 0L64.93 19.97L67.79 50.82L42.34 30.35L55.65 0Z" fill="#f29a2e"/>
+    <path d="M5.82 30.35L0 44.57L2.91 66.6L16.57 81.14L26.07 82.51V65.15L5.82 30.35Z" fill="#b66866"/>
+    <path d="M26.07 65.93C25.79 65.93 25.53 65.78 25.39 65.54L5.45 31.27L5.82 30.36L6.41 29.81L25.98 63.45L54.66 0.29L55.65 0L56.08 0.94L26.78 65.48C26.66 65.75 26.4 65.92 26.11 65.94C26.1 65.94 26.08 65.94 26.07 65.94V65.93Z" fill="#ffffff"/>
+  </g>
+  <text x="128" y="112" class="sans" font-size="46" font-weight="700" fill="#1f1d1c" letter-spacing="-1">Vantaz Analytics</text>
+  <text x="64" y="162" class="sans" font-size="21" fill="#57534e">Data, machine learning and AI for mining</text>
+  <defs>
+    <clipPath id="clip-0"><rect x="88" y="198" height="22" width="0"><animate attributeName="width" dur="15s" repeatCount="indefinite" keyTimes="0;0.0;0.06;0.16;0.19;1" values="0;0;214;214;0;0"/></rect></clipPath>
+    <clipPath id="clip-1"><rect x="88" y="198" height="22" width="0"><animate attributeName="width" dur="15s" repeatCount="indefinite" keyTimes="0;0.2;0.26;0.36;0.39;1" values="0;0;224;224;0;0"/></rect></clipPath>
+    <clipPath id="clip-2"><rect x="88" y="198" height="22" width="0"><animate attributeName="width" dur="15s" repeatCount="indefinite" keyTimes="0;0.4;0.46;0.56;0.59;1" values="0;0;185;185;0;0"/></rect></clipPath>
+    <clipPath id="clip-3"><rect x="88" y="198" height="22" width="0"><animate attributeName="width" dur="15s" repeatCount="indefinite" keyTimes="0;0.6;0.66;0.76;0.79;1" values="0;0;156;156;0;0"/></rect></clipPath>
+    <clipPath id="clip-4"><rect x="88" y="198" height="22" width="0"><animate attributeName="width" dur="15s" repeatCount="indefinite" keyTimes="0;0.8;0.86;0.96;0.99;1" values="0;0;185;185;0;0"/></rect></clipPath>
+  </defs>
+  <g class="mono" font-size="16" fill="#c2410c">
+    <text x="64" y="214" fill="#7a706a">&gt;</text>
+    <g class="rotator">
+    <text x="88" y="214" clip-path="url(#clip-0)">flotation optimization</text>
+    <text x="88" y="214" clip-path="url(#clip-1)">belt failure prediction</text>
+    <text x="88" y="214" clip-path="url(#clip-2)">energy optimization</text>
+    <text x="88" y="214" clip-path="url(#clip-3)">fleet monitoring</text>
+    <text x="88" y="214" clip-path="url(#clip-4)">automated reporting</text>
+      <rect y="200" width="9" height="18" fill="#c2410c" x="88">
+        <animate attributeName="x" dur="15s" repeatCount="indefinite" keyTimes="0;0.0;0.06;0.16;0.19;0.2;0.26;0.36;0.39;0.4;0.46;0.56;0.59;0.6;0.66;0.76;0.79;0.8;0.86;0.96;0.99;1" values="88;88;302;302;88;88;312;312;88;88;273;273;88;88;244;244;88;88;273;273;88;88"/>
+        <animate attributeName="opacity" dur="1s" repeatCount="indefinite" values="1;1;0;0" keyTimes="0;0.5;0.5;1" calcMode="discrete"/>
+      </rect>
+    </g>
+    <text class="static" x="88" y="214">process optimization · predictive maintenance</text>
+  </g>
+  <g fill="none" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+    <path id="l-a" d="M600,210 H800 L880,130 H1160" stroke="#ff7942"/>
+    <path id="l-b" d="M840,30 V170 L920,250 H1160" stroke="#f29a2e"/>
+    <path id="l-c" d="M620,90 H960 L1000,130 L1080,210 H1160" stroke="#e23b3b"/>
+  </g>
+  <g class="trains">
+    <circle r="5" fill="#1f1d1c"><animateMotion dur="7s" begin="0s" repeatCount="indefinite"><mpath href="#l-a"/></animateMotion></circle>
+    <circle r="5" fill="#1f1d1c"><animateMotion dur="7s" begin="-3.5s" repeatCount="indefinite"><mpath href="#l-a"/></animateMotion></circle>
+    <circle r="5" fill="#1f1d1c"><animateMotion dur="6s" begin="-1s" repeatCount="indefinite"><mpath href="#l-b"/></animateMotion></circle>
+    <circle r="5" fill="#1f1d1c"><animateMotion dur="8s" begin="-2s" repeatCount="indefinite"><mpath href="#l-c"/></animateMotion></circle>
+    <circle r="5" fill="#1f1d1c"><animateMotion dur="8s" begin="-6s" repeatCount="indefinite"><mpath href="#l-c"/></animateMotion></circle>
+  </g>
+  <circle cx="700" cy="210" r="6" fill="#fffaf6" stroke="#ff7942" stroke-width="3"/>
+  <circle cx="720" cy="90" r="6" fill="#fffaf6" stroke="#e23b3b" stroke-width="3"/>
+  <circle cx="840" cy="50" r="6" fill="#fffaf6" stroke="#f29a2e" stroke-width="3"/>
+  <circle cx="1060" cy="250" r="6" fill="#fffaf6" stroke="#f29a2e" stroke-width="3"/>
+  <circle cx="1120" cy="130" r="6" fill="#fffaf6" stroke="#ff7942" stroke-width="3"/>
+  <circle cx="1120" cy="210" r="6" fill="#fffaf6" stroke="#e23b3b" stroke-width="3"/>
+  <circle cx="840" cy="170" r="9" fill="#fffaf6" stroke="#1f1d1c" stroke-width="3"/>
+  <circle cx="1000" cy="130" r="9" fill="#fffaf6" stroke="#1f1d1c" stroke-width="3"/>
+  <g class="mono" font-size="12" fill="#7a706a">
+    <text x="700" y="238" text-anchor="middle">sensors</text>
+    <text x="720" y="72" text-anchor="middle">telemetry</text>
+    <text x="856" y="55" text-anchor="start">ERP</text>
+    <text x="1060" y="234" text-anchor="middle">reports</text>
+    <text x="1120" y="112" text-anchor="middle">alerts</text>
+    <text x="1120" y="194" text-anchor="middle">decisions</text>
+    <text x="824" y="175" text-anchor="end">data platform</text>
+    <text x="1014" y="116" text-anchor="start">ML models</text>
+  </g>
+</svg>
