@@ -9,7 +9,7 @@ GitHub reads this repository by its name, so it must stay `.github` on GitHub.
 | Path | Purpose |
 |---|---|
 | [`profile/README.md`](profile/README.md) | Public profile shown on the organization page |
-| [`profile/assets/`](profile/assets) | Banners (dark and light) and Vantaz logos used by the profile |
+| [`profile/assets/`](profile/assets) | Banners (dark and light) and the Vantaz Analytics logo used by the profile |
 | [`scripts/make_banner.py`](scripts/make_banner.py) | Generates both banners; edit it and run it instead of editing the SVGs by hand |
 
 ## Editing the profile

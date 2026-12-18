@@ -10,24 +10,29 @@ from pathlib import Path
 
 OUT = Path(sys.argv[1])
 
-# Vantaz logo mark (faceted gem), from vantaz.com footer logo, viewBox 0 0 68 83.
+# Vantaz logo mark (faceted gem, vector from vantaz.com), viewBox 0 0 68 83,
+# coloured with the Analytics palette.
 MARK = [
-    ("M5.82 30.35L26.07 65.15L55.65 0L30.74 7.2L5.82 30.35Z", "orange"),
-    ("M67.79 50.82L50.55 73.93L26.07 82.51V65.15L42.34 30.35L67.79 50.82Z", "red"),
-    ("M55.65 0L64.93 19.97L67.79 50.82L42.34 30.35L55.65 0Z", "amber"),
-    ("M5.82 30.35L0 44.57L2.91 66.6L16.57 81.14L26.07 82.51V65.15L5.82 30.35Z", "mauve"),
+    ("M5.82 30.35L26.07 65.15L55.65 0L30.74 7.2L5.82 30.35Z", "top"),
+    ("M67.79 50.82L50.55 73.93L26.07 82.51V65.15L42.34 30.35L67.79 50.82Z", "bottom"),
+    ("M55.65 0L64.93 19.97L67.79 50.82L42.34 30.35L55.65 0Z", "right"),
+    ("M5.82 30.35L0 44.57L2.91 66.6L16.57 81.14L26.07 82.51V65.15L5.82 30.35Z", "left"),
     ("M26.07 65.93C25.79 65.93 25.53 65.78 25.39 65.54L5.45 31.27L5.82 30.36L6.41 29.81"
      "L25.98 63.45L54.66 0.29L55.65 0L56.08 0.94L26.78 65.48C26.66 65.75 26.4 65.92 26.11"
      " 65.94C26.1 65.94 26.08 65.94 26.07 65.94V65.93Z", "facet"),
 ]
 
+# Palette from the Vantaz Analytics logo (github.com/Vantaz-Analytics avatar):
+# navy #092334, blue #206e8c, teal #2f8a99, #31a1ad, aqua #4ec1c6, mist #89cece.
 THEMES = {
-    "dark": dict(bg="#101010", border="#2a2725", title="#f5f0ec", sub="#a8a29e",
-                 muted="#7a706a", accent="#ff7942", train="#eee6e0", facet="#ffffff",
-                 orange="#ff7942", red="#f14a4a", amber="#ffb24f", mauve="#b66866"),
-    "light": dict(bg="#fffaf6", border="#e6ded8", title="#1f1d1c", sub="#57534e",
-                  muted="#7a706a", accent="#c2410c", train="#1f1d1c", facet="#ffffff",
-                  orange="#ff7942", red="#e23b3b", amber="#f29a2e", mauve="#b66866"),
+    "dark": dict(bg="#092334", border="#17394b", title="#f0f8f8", sub="#9fbac4",
+                 muted="#6f8f9c", accent="#4ec1c6", train="#f0f8f8", facet="#ffffff",
+                 line_a="#4ec1c6", line_b="#89cece", line_c="#2f8a99",
+                 top="#2f8a99", bottom="#31a1ad", right="#4ec1c6", left="#206e8c"),
+    "light": dict(bg="#f4fafa", border="#d3e6e8", title="#092334", sub="#3d5866",
+                  muted="#5f7a87", accent="#206e8c", train="#092334", facet="#ffffff",
+                  line_a="#31a1ad", line_b="#89cece", line_c="#206e8c",
+                  top="#2f8a99", bottom="#31a1ad", right="#4ec1c6", left="#206e8c"),
 }
 
 ROTATOR = [
@@ -97,9 +102,9 @@ def banner(theme):
     <text class="static" x="88" y="214">process optimization · predictive maintenance</text>
   </g>
   <g fill="none" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
-    <path id="l-a" d="M600,210 H800 L880,130 H1160" stroke="{c["orange"]}"/>
-    <path id="l-b" d="M840,30 V170 L920,250 H1160" stroke="{c["amber"]}"/>
-    <path id="l-c" d="M620,90 H960 L1000,130 L1080,210 H1160" stroke="{c["red"]}"/>
+    <path id="l-a" d="M600,210 H800 L880,130 H1160" stroke="{c["line_a"]}"/>
+    <path id="l-b" d="M840,30 V170 L920,250 H1160" stroke="{c["line_b"]}"/>
+    <path id="l-c" d="M620,90 H960 L1000,130 L1080,210 H1160" stroke="{c["line_c"]}"/>
   </g>
   <g class="trains">
     <circle r="5" fill="{c["train"]}"><animateMotion dur="7s" begin="0s" repeatCount="indefinite"><mpath href="#l-a"/></animateMotion></circle>
@@ -108,12 +113,12 @@ def banner(theme):
     <circle r="5" fill="{c["train"]}"><animateMotion dur="8s" begin="-2s" repeatCount="indefinite"><mpath href="#l-c"/></animateMotion></circle>
     <circle r="5" fill="{c["train"]}"><animateMotion dur="8s" begin="-6s" repeatCount="indefinite"><mpath href="#l-c"/></animateMotion></circle>
   </g>
-  <circle cx="700" cy="210" r="6" fill="{c["bg"]}" stroke="{c["orange"]}" stroke-width="3"/>
-  <circle cx="720" cy="90" r="6" fill="{c["bg"]}" stroke="{c["red"]}" stroke-width="3"/>
-  <circle cx="840" cy="50" r="6" fill="{c["bg"]}" stroke="{c["amber"]}" stroke-width="3"/>
-  <circle cx="1060" cy="250" r="6" fill="{c["bg"]}" stroke="{c["amber"]}" stroke-width="3"/>
-  <circle cx="1120" cy="130" r="6" fill="{c["bg"]}" stroke="{c["orange"]}" stroke-width="3"/>
-  <circle cx="1120" cy="210" r="6" fill="{c["bg"]}" stroke="{c["red"]}" stroke-width="3"/>
+  <circle cx="700" cy="210" r="6" fill="{c["bg"]}" stroke="{c["line_a"]}" stroke-width="3"/>
+  <circle cx="720" cy="90" r="6" fill="{c["bg"]}" stroke="{c["line_c"]}" stroke-width="3"/>
+  <circle cx="840" cy="50" r="6" fill="{c["bg"]}" stroke="{c["line_b"]}" stroke-width="3"/>
+  <circle cx="1060" cy="250" r="6" fill="{c["bg"]}" stroke="{c["line_b"]}" stroke-width="3"/>
+  <circle cx="1120" cy="130" r="6" fill="{c["bg"]}" stroke="{c["line_a"]}" stroke-width="3"/>
+  <circle cx="1120" cy="210" r="6" fill="{c["bg"]}" stroke="{c["line_c"]}" stroke-width="3"/>
   <circle cx="840" cy="170" r="9" fill="{c["bg"]}" stroke="{c["title"]}" stroke-width="3"/>
   <circle cx="1000" cy="130" r="9" fill="{c["bg"]}" stroke="{c["title"]}" stroke-width="3"/>
   <g class="mono" font-size="12" fill="{c["muted"]}">

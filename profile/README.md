@@ -63,10 +63,6 @@ logistics.
 
 <br>
 
-<a href="https://vantaz.com">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/logo-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="assets/logo-light.svg">
-    <img alt="Vantaz" src="assets/logo-light.svg" height="48">
-  </picture>
+<a href="https://vantaz.com/analytics">
+  <img alt="Vantaz Analytics" src="assets/logo.png" height="64">
 </a>
